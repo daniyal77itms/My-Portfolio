@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="ogBg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#030712" />
+      <stop offset="55%" stop-color="#070D1F" />
+      <stop offset="100%" stop-color="#0C1530" />
+    </linearGradient>
+    <linearGradient id="ogAccent" x1="160" y1="160" x2="980" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="50%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#ogBg)" />
+  <circle cx="950" cy="150" r="240" fill="#3B82F6" fill-opacity="0.14" />
+  <circle cx="240" cy="510" r="220" fill="#8B5CF6" fill-opacity="0.14" />
+  <rect x="80" y="80" width="1040" height="470" rx="28" fill="#070D1F" fill-opacity="0.85" stroke="url(#ogAccent)" stroke-opacity="0.45" stroke-width="2" />
+  <rect x="130" y="135" width="76" height="76" rx="18" fill="#0C1530" stroke="url(#ogAccent)" stroke-width="2.5" />
+  <text x="168" y="182" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-weight="800" font-size="30">DA</text>
+  <text x="130" y="290" fill="#F8FAFC" font-family="system-ui, sans-serif" font-weight="800" font-size="62">Daniyal Ahmed</text>
+  <text x="130" y="355" fill="url(#ogAccent)" font-family="system-ui, sans-serif" font-weight="700" font-size="34">Full Stack Developer</text>
+  <text x="130" y="425" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="24">Building Modern Web Experiences · Turning Ideas Into Digital Products</text>
+</svg>

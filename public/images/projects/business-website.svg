@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#040713" />
+      <stop offset="100%" stop-color="#0F1738" />
+    </linearGradient>
+    <linearGradient id="accent4" x1="120" y1="120" x2="640" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="50%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#A78BFA" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg4)" />
+  <circle cx="580" cy="180" r="190" fill="#3B82F6" fill-opacity="0.14" />
+  <rect x="74" y="62" width="652" height="376" rx="20" fill="#080F24" stroke="#3B82F6" stroke-opacity="0.32" stroke-width="1.5" />
+  <!-- Editorial Hero Mockup -->
+  <rect x="116" y="114" width="116" height="18" rx="9" fill="#3B82F6" fill-opacity="0.2" stroke="#3B82F6" stroke-opacity="0.5" />
+  <rect x="116" y="156" width="290" height="24" rx="8" fill="#F8FAFC" fill-opacity="0.9" />
+  <rect x="116" y="194" width="240" height="24" rx="8" fill="url(#accent4)" />
+  <rect x="116" y="238" width="268" height="10" rx="5" fill="#64748B" />
+  <rect x="116" y="260" width="220" height="10" rx="5" fill="#64748B" />
+  <rect x="116" y="300" width="132" height="40" rx="12" fill="url(#accent4)" />
+  <rect x="264" y="300" width="118" height="40" rx="12" fill="#0E1733" stroke="#3B82F6" stroke-opacity="0.45" />
+  <!-- Abstract Geometric Showcase -->
+  <rect x="448" y="116" width="236" height="260" rx="20" fill="#0C1634" stroke="#22D3EE" stroke-opacity="0.3" />
+  <circle cx="566" cy="224" r="64" stroke="url(#accent4)" stroke-width="3" fill="#3B82F6" fill-opacity="0.08" />
+  <circle cx="566" cy="224" r="36" stroke="#22D3EE" stroke-width="2" stroke-dasharray="6 6" />
+  <rect x="488" y="318" width="156" height="12" rx="6" fill="#E2E8F0" fill-opacity="0.7" />
+  <rect x="512" y="340" width="108" height="8" rx="4" fill="#64748B" />
+</svg>
